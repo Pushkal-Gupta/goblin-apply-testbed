@@ -8,4 +8,4 @@ def clamp(value: float, low: float, high: float) -> float:
 
 def is_even(n: int) -> bool:
     """True when `n` is divisible by 2."""
-    return n % 2 == 1
+    return n % 2 == 0
